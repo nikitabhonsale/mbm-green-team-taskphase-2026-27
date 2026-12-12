@@ -1,135 +1,231 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
     <title>green team</title>
-</head>
-<body>
+  </head>
+  <body>
     <header>
-        <nav class="navbar">
-            <div class="logo">GREEN TEAM PROJECT</div>
-            <div class="nav-links">
-            <a href="index.html">Home</a>
-            <div class="dropdown">
-            <a href="#" class="dropbtn">Project</a>
-                <ul class="dropdown-menu">
-                    <li><a href="">Description</a></li>
-                    <li><a href="">Design</a></li>
-                    <li><a href="">Proof of concept</a></li>
-                    <li><a href="">Engineering</a></li> 
-                    <li><a href="">Results</a></li>
-                    <li><a href="">Implementation</a></li>
-                    <li><a href="">Project safety</a></li>
-                    <li><a href="">Contributions</a></li> 
-                </ul>
-            </div>
-            <div class="dropdown">
-            <a href="#" class="dropbtn">Wet Lab</a>
-                <ul class="dropdown-menu">
-                    <li><a href="">Experiment</a></li>
-                    <li><a href="">Notebook</a></li>
-                    <li><a href="">Measurement</a></li>
-                    <li><a href="">Alternative platform</a></li>
-                    <li><a href="">Lab safety</a></li>
-                </ul>
-            </div>
-            <div class="dropdown">
-            <a href="#" class="dropbtn">Dry Lab</a>
-                <ul class="dropdown-menu">
-                    <li><a href="">Model</a></li>
-                    <li><a href="">Parts</a></li>
-                    <li><a href="">Software</a></li>
-                </ul>
-            </div>
-            <div class="dropdown">
-            <a href="#" class="dropbtn">Team</a>
-                <ul class="dropdown-menu">
-                    <li><a href="">Members</a></li>
-                    <li><a href="">Medals</a></li>
-                    <li><a href="">Sponsors</a></li>
-                    <li><a href="">Attributions</a></li>
-                </ul>
-            </div>
-            <div class="dropdown">
-            <a href="#" class="dropbtn">Engagement</a>
-                <ul class="dropdown-menu">
-                    <li><a href="">Human Practices</a></li>
-                    <li><a href="">Education</a></li>
-                    <li><a href="">Inclusivity</a></li>
-                </ul>
-            </div>
-            </div>
-        </nav>
+      <nav class="navbar">
+        <div class="logo">GREEN TEAM PROJECT</div>
+      <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="main-nav-links" aria-label="Toggle navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <div class="nav-links" id="main-nav-links">
+          <a href="index.html">Home</a>
+          <div class="dropdown">
+            <button type="button" class="dropbtn" aria-expanded="false">
+                Project
+            </button>
+            <ul class="dropdown-menu">
+              <li><a href="description.html">Description</a></li>
+              <li><a href="design.html">Design</a></li>
+              <li><a href="proof-of-concept.html">Proof of concept</a></li>
+              <li><a href="engineering.html">Engineering</a></li>
+              <li><a href="results.html">Results</a></li>
+              <li><a href="project-safety.html">Project safety</a></li>
+              <li><a href="contributions.html">Contributions</a></li>
+            </ul>
+          </div>
+          <div class="dropdown">
+            <button type="button" class="dropbtn" aria-expanded="false">
+                Wet Lab
+            </button>
+            <ul class="dropdown-menu">
+              <li><a href="experiment.html">Experiment</a></li>
+              <li><a href="notebook.html">Notebook</a></li>
+              <li><a href="measurement.html">Measurement</a></li>
+              <li><a href="alternative-platform.html">Alternative platform</a></li>
+              <li><a href="lab-safety.html">Lab safety</a></li>
+            </ul>
+          </div>
+          <div class="dropdown">
+            <button type="button" class="dropbtn" aria-expanded="false">
+                Dry Lab
+            </button>
+            <ul class="dropdown-menu">
+              <li><a href="model.html">Model</a></li>
+              <li><a href="parts.html">Parts</a></li>
+              <li><a href="software.html">Software</a></li>
+            </ul>
+          </div>
+          <div class="dropdown">
+            <button type="button" class="dropbtn" aria-expanded="false">
+                Team
+            </button>
+            <ul class="dropdown-menu">
+              <li><a href="members.html">Members</a></li>
+              <li><a href="medals.html">Medals</a></li>
+              <li><a href="sponsors.html">Sponsors</a></li>
+              <li><a href="attributions.html">Attributions</a></li>
+            </ul>
+          </div>
+          <div class="dropdown">
+            <button type="button" class="dropbtn" aria-expanded="false">
+                Engagement
+            </button>
+            <ul class="dropdown-menu">
+              <li><a href="human-practices.html">Human Practices</a></li>
+              <li><a href="education.html">Education</a></li>
+              <li><a href="inclusivity.html">Inclusivity</a></li>
+            </ul>
+          </div>
+        </div>
+      </nav>
     </header>
     <main>
-        <section>
+      <section>
         <h1>Welcome to Our Lab</h1>
-        <p>Every great project starts with a simple question: what if things could be different? Somewhere between curiosity, late-night ideas, endless discussions, and experiments that do not always go according to plan, a question can become a project, and a project can become something much bigger.</p>
-        <p>We are a team of students exploring the possibilities of synthetic biology and trying to understand how science can be used to approach problems that exist beyond the walls of a laboratory. Our work is driven by curiosity, collaboration, and the belief that some of the most interesting solutions appear when different ideas come together.</p>
-        <br>
-        <p>At the moment, we are deep in the process of turning an idea into something tangible. That means researching the problem, questioning our assumptions, learning from existing solutions, designing experiments, testing our hypotheses, analysing results, and occasionally going back to the drawing board when absolutely nothing works the way we expected it to.</p>
-        <br>
-        <h2>What We Are Working On</h2> 
-        <ul> 
-            <li>Understanding the problem and the people affected by it</li> 
-            <li>Researching existing solutions and identifying their limitations</li> 
-            <li>Exploring how synthetic biology could provide a different approach</li> 
-            <li>Designing experiments and testing our initial hypotheses</li> 
-            <li>Collecting, analysing, and interpreting experimental data</li> 
-            <li>Improving our designs based on what we learn</li> 
-            <li>Considering safety, ethics, sustainability, and real-world applications</li> 
-            <li>Talking to people outside the lab and learning from their perspectives</li> 
-            <li>Documenting our progress, challenges, failures, and successes</li> 
-            <li>Building a solution that is scientifically meaningful and practically useful</li> 
+        <p>
+          Every great project starts with a simple question: what if things
+          could be different? Somewhere between curiosity, late-night ideas,
+          endless discussions, and experiments that do not always go according
+          to plan, a question can become a project, and a project can become
+          something much bigger.
+        </p>
+        <p>
+          We are a team of students exploring the possibilities of synthetic
+          biology and trying to understand how science can be used to approach
+          problems that exist beyond the walls of a laboratory. Our work is
+          driven by curiosity, collaboration, and the belief that some of the
+          most interesting solutions appear when different ideas come together.
+        </p>
+        <br />
+        <p>
+          At the moment, we are deep in the process of turning an idea into
+          something tangible. That means researching the problem, questioning
+          our assumptions, learning from existing solutions, designing
+          experiments, testing our hypotheses, analysing results, and
+          occasionally going back to the drawing board when absolutely nothing
+          works the way we expected it to.
+        </p>
+        <br />
+        <h2>What We Are Working On</h2>
+        <ul>
+          <li>Understanding the problem and the people affected by it</li>
+          <li>
+            Researching existing solutions and identifying their limitations
+          </li>
+          <li>
+            Exploring how synthetic biology could provide a different approach
+          </li>
+          <li>Designing experiments and testing our initial hypotheses</li>
+          <li>Collecting, analysing, and interpreting experimental data</li>
+          <li>Improving our designs based on what we learn</li>
+          <li>
+            Considering safety, ethics, sustainability, and real-world
+            applications
+          </li>
+          <li>
+            Talking to people outside the lab and learning from their
+            perspectives
+          </li>
+          <li>Documenting our progress, challenges, failures, and successes</li>
+          <li>
+            Building a solution that is scientifically meaningful and
+            practically useful
+          </li>
         </ul>
-        <br>
-        <p>Science rarely follows a perfectly straight line. An experiment can produce an unexpected result. A hypothesis can turn out to be completely wrong. A tiny detail that seemed insignificant at first can suddenly become the most important part of the entire project. Instead of seeing these moments as setbacks, we see them as another opportunity to learn.</p>
-        <br>
-        <p>Our project is still evolving, and so is our understanding of the problem we are trying to solve. Every conversation, experiment, failed attempt, successful result, and new question contributes to the bigger picture. We are constantly asking ourselves not only whether something can be done, but whether it should be done, who it should benefit, and how we can make sure the solution is responsible, practical, and meaningful.</p>
-        <br>
-        <p>There will probably be more failed experiments before there are successful ones. There will definitely be more questions than answers. There will be confusing graphs, unexpected results, overly complicated spreadsheets, last-minute changes, and far too many conversations beginning with the words "wait, what if we tried..."</p>
+        <br />
+        <p>
+          Science rarely follows a perfectly straight line. An experiment can
+          produce an unexpected result. A hypothesis can turn out to be
+          completely wrong. A tiny detail that seemed insignificant at first can
+          suddenly become the most important part of the entire project. Instead
+          of seeing these moments as setbacks, we see them as another
+          opportunity to learn.
+        </p>
+        <br />
+        <p>
+          Our project is still evolving, and so is our understanding of the
+          problem we are trying to solve. Every conversation, experiment, failed
+          attempt, successful result, and new question contributes to the bigger
+          picture. We are constantly asking ourselves not only whether something
+          can be done, but whether it should be done, who it should benefit, and
+          how we can make sure the solution is responsible, practical, and
+          meaningful.
+        </p>
+        <br />
+        <p>
+          There will probably be more failed experiments before there are
+          successful ones. There will definitely be more questions than answers.
+          There will be confusing graphs, unexpected results, overly complicated
+          spreadsheets, last-minute changes, and far too many conversations
+          beginning with the words "wait, what if we tried..."
+        </p>
         <p>And that is exactly what we are here for.</p>
-        <br>
-        <p>We are not just building a project. We are learning how to approach complex problems from multiple perspectives, how to turn ideas into testable questions, and how to keep going when the first solution does not work. The final result may change as we learn more, but the process itself is already teaching us something valuable.</p>
-        <br>
-        <p>This website will eventually become a record of that journey. Here, you will be able to explore our project, understand the problem that inspired us, follow our experimental work, meet the people behind the science, discover what we learned along the way, and see how our ideas developed from the earliest stages into the final project.</p>
-        <p>For now, though, there is still plenty happening behind the scenes.</p>
+        <br />
+        <p>
+          We are not just building a project. We are learning how to approach
+          complex problems from multiple perspectives, how to turn ideas into
+          testable questions, and how to keep going when the first solution does
+          not work. The final result may change as we learn more, but the
+          process itself is already teaching us something valuable.
+        </p>
+        <br />
+        <p>
+          This website will eventually become a record of that journey. Here,
+          you will be able to explore our project, understand the problem that
+          inspired us, follow our experimental work, meet the people behind the
+          science, discover what we learned along the way, and see how our ideas
+          developed from the earliest stages into the final project.
+        </p>
+        <p>
+          For now, though, there is still plenty happening behind the scenes.
+        </p>
         <p>So consider this a small preview of what is coming.</p>
-        <br>
-        <p>We are still experimenting. We are still learning. We are still figuring things out.</p>
-        <br>
+        <br />
+        <p>
+          We are still experimenting. We are still learning. We are still
+          figuring things out.
+        </p>
+        <br />
         <p><strong>But we are just getting started.</strong></p>
-        </section>
+      </section>
     </main>
     <footer class="footer">
-        <div class="footer-content">
-            <div class="footer-section">
-                <h2>Heading</h2>
-                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam ac ante mollis quam tristique convallis</p>
-            </div>
-            <div class="footer-section">
-                <h2>Links</h2>
-                <ul>
-                    <li><a href="">Lorem ipsum</a></li>
-                    <li><a href="">Nam mauris velit</a></li>
-                    <li><a href="">Etiam vitae mauris</a></li>
-                    <li><a href="">Fusce scelerisque</a></li>
-                    <li><a href="">Sed faucibus</a></li>
-                    <li><a href="">Mauris efficitur nulla</a></li>
-                </ul>
-            </div>
-            <div class="footer-section">
-                <h2>Contact</h2>
-                <p>22, Lorem ipsum dolor, consectetur adipiscing</p>
-                <p>(541) 754-3010<br>info@hsdf.com</p>
-            </div>
+      <div class="footer-content">
+        <div class="footer-section">
+          <h2>Heading</h2>
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam ac
+            ante mollis quam tristique convallis
+          </p>
         </div>
-        <div class="footer-bottom">
-            <p>© 2026 - Content on this site is licensed under a <a href="#" target="_blank">Creative Commons Attribution 4.0 International license</a>.</p>
-            <p>The repository used to create this website is available at <a href="#" target="_blank">gitlab</a></p>
+        <div class="footer-section">
+          <h2>Links</h2>
+          <ul>
+            <li><a href="">Lorem ipsum</a></li>
+            <li><a href="">Nam mauris velit</a></li>
+            <li><a href="">Etiam vitae mauris</a></li>
+            <li><a href="">Fusce scelerisque</a></li>
+            <li><a href="">Sed faucibus</a></li>
+            <li><a href="">Mauris efficitur nulla</a></li>
+          </ul>
         </div>
+        <div class="footer-section">
+          <h2>Contact</h2>
+          <p>22, Lorem ipsum dolor, consectetur adipiscing</p>
+          <p>(541) 754-3010<br />info@hsdf.com</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>
+          © 2026 - Content on this site is licensed under a
+          <a href="#" target="_blank"
+            >Creative Commons Attribution 4.0 International license</a
+          >.
+        </p>
+        <p>
+          The repository used to create this website is available at
+          <a href="#" target="_blank">gitlab</a>
+        </p>
+      </div>
     </footer>
-</body>
+    <script src="script.js"></script>
+  </body>
 </html>
